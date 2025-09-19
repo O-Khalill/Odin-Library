@@ -18,8 +18,35 @@
     </header>
     <main>
       <section class="main-section">
-        <div class="plus-sign">
-          <a href=""><div class="plus"></div></a>
+        <button class="plus"></button>
+
+        <div class="modal" id="formModal">
+          <div class="card">
+            <form id="bookForm">
+              <h2>Add book</h2>
+              <input type="text" id="title" placeholder="Book Title" required />
+              <input type="text" id="author" placeholder="Author" required />
+
+              <div class="radio">
+                <label
+                  ><input type="radio" name="status" value="reading" />
+                  Reading</label
+                >
+                <label
+                  ><input type="radio" name="status" value="finished" />
+                  Finished
+                </label>
+                <label
+                  ><input type="radio" name="status" value="finished" /> To
+                  read</label
+                >
+              </div>
+
+              <input type="file" id="cover" accept="image/*" />
+
+              <button type="submit">Add Book</button>
+            </form>
+          </div>
         </div>
       </section>
     </main>
