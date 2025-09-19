@@ -21,7 +21,7 @@ function getBookData() {
     const file = formData.get("cover");
     const card = document.createElement("div");
     card.classList.add("card");
-    card.style.height = "10rem";
+    card.style.height = "fit-content";
 
     const title = document.createElement("h3");
     title.textContent = data.title;
@@ -34,7 +34,7 @@ function getBookData() {
       const img = document.createElement("img");
       img.src = URL.createObjectURL(file);
       img.alt = `${data.title} cover`;
-      img.style.width = "100px";
+      img.style.width = "400px";
       img.style.height = "auto";
       img.style.borderRadius = "0.5rem";
       card.appendChild(img);
