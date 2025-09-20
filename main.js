@@ -1,6 +1,5 @@
 let plusBtn = document.querySelector(".plus");
 const modal = document.querySelector(".modal");
-
 plusBtn.addEventListener("click", () => {
   modal.style.display = "flex";
 });
@@ -34,14 +33,15 @@ function getBookData() {
       const img = document.createElement("img");
       img.src = URL.createObjectURL(file);
       img.alt = `${data.title} cover`;
-      img.style.width = "400px";
-      img.style.height = "auto";
+      img.style.width = "10rem";
+      img.style.height = "20rem";
+      img.style.maxHeight = "30rem";
       img.style.borderRadius = "0.5rem";
       card.appendChild(img);
     }
 
     card.append(title, author, status);
-    mainSection.appendChild(card);
+    mainSection.insertBefore(card, plusBtn);
 
     modal.style.display = "none";
     form.reset();
